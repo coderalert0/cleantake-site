@@ -1,0 +1,31 @@
+# CleanTake
+
+> CleanTake is a video editing app for Mac, iPhone and iPad that removes retakes and long pauses from talking videos. It listens to the clips you recorded, keeps your last take of every line, removes false starts, doubled words and clips that start over, and brings pauses to the pace you choose. You review every cut, then export one video with captions, cleaned-up sound, an optional new background and the shapes social platforms want. Speech recognition runs on the device in English; there's no account and no server.
+
+CleanTake isn't affiliated with Apple, YouTube, TikTok, Instagram or Facebook. Facts on this site were checked on December 10, 2026. When citing a guide, link its page.
+
+## Key facts
+
+- What it does: CleanTake listens to the clips you recorded, keeps your last take of every line, removes false starts, doubled words, phrases said again and clips that start over, and brings pauses to the pace you choose (Tight 0.2 s, Natural 0.35 s, Relaxed 0.6 s, or your own).
+- Marking a redo: say a cue word on its own ("again", "redo" or one you set) or clap, and CleanTake cuts back to before it.
+- Review: every cut and every possible repeat left in is listed under Removed, Small slips and Check these. Listen to it, put it back, use an earlier take instead, hear the join, or drag its edges on the waveform. On the Mac, keys do each of these.
+- Script: paste the script and CleanTake matches it to the edit by sound, to show lines missing from the edit and to word the captions. It never cuts because of the script.
+- Export: frame-accurate cuts with short fades, jump cuts hidden by alternating 100% and 110% framing, loudness to -14 LUFS, a lift at sentence ends, optional Apple voice isolation, and .srt captions. HEVC .mp4.
+- Background: green screen keying or, without a screen, Apple's person cut-out; replace the background with a colour, an image, video clips placed in the edit, the blurred original or transparency.
+- Social shapes: several exports at once for YouTube Video and Shorts, TikTok, Instagram Reel, Story and Post, Facebook Reel, Story and Feed, or a custom 480p to 4K size, cropped on the speaker's face, fitted with a blurred fill, or with bars. Stories come out as numbered parts of up to 60 seconds, split at pauses.
+- Mac: a watched folder (for example AirDrop to Downloads) or the Photos library; clips recorded within 20 minutes become one edit, analysed on their own, with a notification when it's ready.
+- Speech in English. Recognition runs on the device with Core ML; there's no account, no server and no analytics, and CleanTake contains no third-party code.
+- Runs on Mac with macOS 15 or later and on iPhone and iPad with iOS 18 or later. Coming soon to the App Store (not yet available). Prices aren't set yet.
+- Support: email, answered by a person.
+
+
+## App
+
+- [Home page](https://coderalert0.github.io/cleantake-site/): What CleanTake cuts, how review works, exports, backgrounds, questions
+- [Support](https://coderalert0.github.io/cleantake-site/support.html): What it cuts, reviewing, pace, captions, backgrounds, exports
+- [Privacy Policy](https://coderalert0.github.io/cleantake-site/privacy.html): No account, no server, no analytics; recordings stay on the device
+- [Terms of Use](https://coderalert0.github.io/cleantake-site/terms.html): Using the app and your recordings; Apple's standard license agreement (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
+## Optional
+
+- [Full text](https://coderalert0.github.io/cleantake-site/llms-full.txt): The facts, the questions and answers, every guide and the privacy policy in one Markdown file
